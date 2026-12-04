@@ -1,0 +1,16 @@
+{
+  "original_filename": "nist_sp_800_63b_summary.pdf",
+  "original_file_hash": "617746e553a9e2da49bfbd4eef0dfc3094758a39b869314e4173ac36605cde22",
+  "conversion_timestamp": "2026-12-04T09:22:32.638501+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 36,
+  "processing_duration_sec": 14.879,
+  "output_markdown_filename": "nist_sp_800_63b_summary.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 739891,
+  "output_size_bytes": 234790
+}

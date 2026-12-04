@@ -1,0 +1,16 @@
+{
+  "original_filename": "w3c_wcag_quickref_sample.pdf",
+  "original_file_hash": "a693998ff2a475d128c11644fbf02374249f08ac134d526a4d9b913d8b5834a5",
+  "conversion_timestamp": "2026-12-04T09:22:44.882232+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 1,
+  "processing_duration_sec": 1.11,
+  "output_markdown_filename": "w3c_wcag_quickref_sample.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 66887,
+  "output_size_bytes": 994
+}

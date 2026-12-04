@@ -1,0 +1,16 @@
+{
+  "original_filename": "arxiv_attention_is_all_you_need.pdf",
+  "original_file_hash": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+  "conversion_timestamp": "2026-12-04T09:20:01.142488+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 15,
+  "processing_duration_sec": 9.659,
+  "output_markdown_filename": "arxiv_attention_is_all_you_need.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 2215244,
+  "output_size_bytes": 49121
+}

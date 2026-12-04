@@ -1,0 +1,16 @@
+{
+  "original_filename": "irs_form_w9_sample.pdf",
+  "original_file_hash": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+  "conversion_timestamp": "2026-12-04T09:20:20.009531+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 6,
+  "processing_duration_sec": 4.545,
+  "output_markdown_filename": "irs_form_w9_sample.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 140815,
+  "output_size_bytes": 43370
+}

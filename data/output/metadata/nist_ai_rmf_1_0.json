@@ -1,0 +1,16 @@
+{
+  "original_filename": "nist_ai_rmf_1_0.pdf",
+  "original_file_hash": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1",
+  "conversion_timestamp": "2026-12-04T09:22:04.746744+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 48,
+  "processing_duration_sec": 10.344,
+  "output_markdown_filename": "nist_ai_rmf_1_0.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 1946127,
+  "output_size_bytes": 149434
+}

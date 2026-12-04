@@ -1,0 +1,15 @@
+source_filename,status,page_count,processing_duration_sec,input_size_bytes,output_size_bytes,output_filename,ocr_used,sha256,warnings,error_details,timestamp,docling_version
+arxiv_attention_is_all_you_need.pdf,success,15,9.659,2215244,49121,arxiv_attention_is_all_you_need.md,False,bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697,,,2026-12-04T09:20:01.142488+00:00,2.156.0
+arxiv_docling_technical_report.pdf,success,9,10.666,5566575,34549,arxiv_docling_technical_report.md,False,82dd470712ce8389f19f20eb9330475e2166a281f8c7990a9f1d0763d73b4d22,,,2026-12-04T09:20:11.828294+00:00,2.156.0
+arxiv_rag_lewis_2020.pdf,success,19,3.598,885323,72572,arxiv_rag_lewis_2020.md,False,23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233,,,2026-12-04T09:20:15.445674+00:00,2.156.0
+irs_form_w9_sample.pdf,success,6,4.545,140815,43370,irs_form_w9_sample.md,False,2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53,,,2026-12-04T09:20:20.009531+00:00,2.156.0
+nasa_scanned_apollo11_sample.pdf,success,28,71.652,14455242,25858,nasa_scanned_apollo11_sample.md,False,efe6efe1241d95b31b3fa6e878091ebe2de4d311e7953f1c20aa4a5da78d3830,,,2026-12-04T09:21:31.700204+00:00,2.156.0
+nih_sample_article.pdf,success,30,22.59,15644599,178867,nih_sample_article.md,False,c6ca524e47200c3e542587ca76ac1dbc89cc67340f948c819250d16fdbd90cfb,,,2026-12-04T09:21:54.362933+00:00,2.156.0
+nist_ai_rmf_1_0.pdf,success,48,10.344,1946127,149434,nist_ai_rmf_1_0.md,False,7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1,,,2026-12-04T09:22:04.746744+00:00,2.156.0
+nist_fips_197_aes.pdf,success,46,12.924,1184436,108781,nist_fips_197_aes.md,False,62c86eb567f13edb8f71826e985da870b04ef6381634f303cdb16e84d47becd1,,,2026-12-04T09:22:17.734101+00:00,2.156.0
+nist_sp_800_63b_summary.pdf,success,36,14.879,739891,234790,nist_sp_800_63b_summary.md,False,617746e553a9e2da49bfbd4eef0dfc3094758a39b869314e4173ac36605cde22,,,2026-12-04T09:22:32.638501+00:00,2.156.0
+scanned_usgs_fact_sheet_image_only.pdf,success,2,7.459,660149,5506,scanned_usgs_fact_sheet_image_only.md,True,210ad89514a4df8b60f660f3e4b4ada7564ec76dee6c9611edefb4c8374c2db1,,,2026-12-04T09:22:40.104530+00:00,2.156.0
+usgs_fact_sheet.pdf,success,4,3.655,1316547,32199,usgs_fact_sheet.md,False,025940c0e214ac4a5b9746a258d2288683fbe11de0091a86fdee0c58cef54c66,,,2026-12-04T09:22:43.769307+00:00,2.156.0
+w3c_wcag_quickref_sample.pdf,success,1,1.11,66887,994,w3c_wcag_quickref_sample.md,False,a693998ff2a475d128c11644fbf02374249f08ac134d526a4d9b913d8b5834a5,,,2026-12-04T09:22:44.882232+00:00,2.156.0
+arxiv_docling_technical_report.pdf,success,9,45.051,5566575,34549,arxiv_docling_technical_report_1.md,False,82dd470712ce8389f19f20eb9330475e2166a281f8c7990a9f1d0763d73b4d22,,,2026-12-04T09:27:28.239344+00:00,2.156.0
+COEP_Technological_University__Pune (5)_4.pdf,success,29,32.956,1327915,32035,COEP_Technological_University__Pune_5__4.md,False,0784e3885800c870286cdafcec84eb58dccf1f29e949a622f684861f0880a458,,,2026-12-04T09:32:20.372398+00:00,2.156.0

@@ -1,0 +1,16 @@
+{
+  "original_filename": "scanned_usgs_fact_sheet_image_only.pdf",
+  "original_file_hash": "210ad89514a4df8b60f660f3e4b4ada7564ec76dee6c9611edefb4c8374c2db1",
+  "conversion_timestamp": "2026-12-04T09:22:40.104530+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 2,
+  "processing_duration_sec": 7.459,
+  "output_markdown_filename": "scanned_usgs_fact_sheet_image_only.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": true,
+  "input_size_bytes": 660149,
+  "output_size_bytes": 5506
+}

@@ -1,0 +1,16 @@
+{
+  "original_filename": "nih_sample_article.pdf",
+  "original_file_hash": "c6ca524e47200c3e542587ca76ac1dbc89cc67340f948c819250d16fdbd90cfb",
+  "conversion_timestamp": "2026-12-04T09:21:54.362933+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 30,
+  "processing_duration_sec": 22.59,
+  "output_markdown_filename": "nih_sample_article.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 15644599,
+  "output_size_bytes": 178867
+}

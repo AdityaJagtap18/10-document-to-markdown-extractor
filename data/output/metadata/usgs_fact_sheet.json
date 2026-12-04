@@ -1,0 +1,16 @@
+{
+  "original_filename": "usgs_fact_sheet.pdf",
+  "original_file_hash": "025940c0e214ac4a5b9746a258d2288683fbe11de0091a86fdee0c58cef54c66",
+  "conversion_timestamp": "2026-12-04T09:22:43.769307+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 4,
+  "processing_duration_sec": 3.655,
+  "output_markdown_filename": "usgs_fact_sheet.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 1316547,
+  "output_size_bytes": 32199
+}

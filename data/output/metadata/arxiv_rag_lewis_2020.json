@@ -1,0 +1,16 @@
+{
+  "original_filename": "arxiv_rag_lewis_2020.pdf",
+  "original_file_hash": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+  "conversion_timestamp": "2026-12-04T09:20:15.445674+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 19,
+  "processing_duration_sec": 3.598,
+  "output_markdown_filename": "arxiv_rag_lewis_2020.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 885323,
+  "output_size_bytes": 72572
+}

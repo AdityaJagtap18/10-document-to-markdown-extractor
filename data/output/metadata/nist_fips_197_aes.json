@@ -1,0 +1,16 @@
+{
+  "original_filename": "nist_fips_197_aes.pdf",
+  "original_file_hash": "62c86eb567f13edb8f71826e985da870b04ef6381634f303cdb16e84d47becd1",
+  "conversion_timestamp": "2026-12-04T09:22:17.734101+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 46,
+  "processing_duration_sec": 12.924,
+  "output_markdown_filename": "nist_fips_197_aes.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 1184436,
+  "output_size_bytes": 108781
+}

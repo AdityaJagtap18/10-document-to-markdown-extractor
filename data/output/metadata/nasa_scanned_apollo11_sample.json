@@ -1,0 +1,16 @@
+{
+  "original_filename": "nasa_scanned_apollo11_sample.pdf",
+  "original_file_hash": "efe6efe1241d95b31b3fa6e878091ebe2de4d311e7953f1c20aa4a5da78d3830",
+  "conversion_timestamp": "2026-12-04T09:21:31.700204+00:00",
+  "docling_version": "2.156.0",
+  "page_count": 28,
+  "processing_duration_sec": 71.652,
+  "output_markdown_filename": "nasa_scanned_apollo11_sample.md",
+  "conversion_status": "success",
+  "warnings": [],
+  "error_details": null,
+  "ocr_enabled": true,
+  "ocr_used": false,
+  "input_size_bytes": 14455242,
+  "output_size_bytes": 25858
+}
